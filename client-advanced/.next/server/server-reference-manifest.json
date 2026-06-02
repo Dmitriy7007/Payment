@@ -1,0 +1,16 @@
+{
+  "node": {
+    "0afe471330100d138de0d828bbab25ae3290b279": {
+      "workers": {
+        "app/(auth)/login/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fmax%2FDocuments%2FProjects%2Fpaid-products%2Fmk-payment-az-record%2Fadvanced%2Fclient-advanced%2Fsrc%2Futils%2Fserver%2Fget-server-auth.ts%22%2C%5B%22getServerAuth%22%5D%5D%5D&__client_imported__=!",
+        "app/(auth)/register/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fmax%2FDocuments%2FProjects%2Fpaid-products%2Fmk-payment-az-record%2Fadvanced%2Fclient-advanced%2Fsrc%2Futils%2Fserver%2Fget-server-auth.ts%22%2C%5B%22getServerAuth%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/(auth)/login/page": "rsc",
+        "app/(auth)/register/page": "rsc"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "s5yw+Bx+hPbwrKs3clXCdxffRiVn6CvfBcyeRoTgLrc="
+}

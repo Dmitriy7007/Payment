@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--foreground-rgb: 0, 0, 0;
+	--background-start-rgb: 214, 219, 220;
+	--background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--foreground-rgb: 255, 255, 255;
+		--background-start-rgb: 0, 0, 0;
+		--background-end-rgb: 0, 0, 0;
+	}
+}
+
+body {
+	color: rgb(var(--foreground-rgb));
+	background: #100f0f;
+	font-size: 18px;
+}
+
+input,
+button {
+	font-size: 18px;
+}
+
+h2 {
+	font-size: 40px;
+}
+
+h1 {
+	font-size: 50px;
+}
+
+button {
+	@apply bg-[#CE5E97] text-white font-bold py-2 px-4 rounded hover:bg-[#B44E8E] focus:outline-none focus:ring focus:ring-[#CE5E97] focus:ring-opacity-50 transition-colors duration-200;
+}
